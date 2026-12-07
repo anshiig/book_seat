@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Seat Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>🎬 Movie Seat Booking</h1>
+        <p class="subtitle">Select your seats and book your tickets!</p>
+
+        <!-- Screen -->
+        <div class="screen-container">
+            <div class="screen"></div>
+            <p>SCREEN THIS WAY</p>
+        </div>
+
+        <!-- Seat Categories -->
+        <div class="legend">
+            <div><span class="seat available"></span> Available</div>
+            <div><span class="seat selected"></span> Selected</div>
+            <div><span class="seat occupied"></span> Occupied</div>
+        </div>
+
+        <!-- Seat Matrix -->
+        <div id="seat-matrix"></div>
+
+        <!-- Booking Summary -->
+        <div class="summary">
+            <h2>Booking Summary</h2>
+
+            <p>Selected Seats:
+                <span id="selected-seats">None</span>
+            </p>
+
+            <p>Total Seats:
+                <span id="seat-count">0</span>
+            </p>
+
+            <h3>Total Price: ₹<span id="total-price">0</span></h3>
+
+            <button id="book-btn">Book Tickets</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

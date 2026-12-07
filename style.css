@@ -1,0 +1,179 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #151525;
+    color: white;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 750px;
+    margin: auto;
+    background: #222238;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+h1 {
+    color: #a78bfa;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #bbb;
+    margin-bottom: 30px;
+}
+
+/* Screen */
+.screen-container {
+    margin: 30px auto;
+}
+
+.screen {
+    height: 8px;
+    max-width: 400px;
+    margin: auto;
+    background: #a78bfa;
+    border-radius: 50%;
+    box-shadow: 0 5px 20px #a78bfa;
+}
+
+.screen-container p {
+    margin-top: 15px;
+    color: #aaa;
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+/* Legend */
+.legend {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 30px 0;
+    font-size: 13px;
+}
+
+.legend div {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Seat Matrix */
+#seat-matrix {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.seat-row {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.row-label {
+    width: 20px;
+    color: #aaa;
+    font-weight: bold;
+}
+
+.seat {
+    width: 28px;
+    height: 28px;
+    border-radius: 7px 7px 3px 3px;
+    display: inline-block;
+}
+
+.seat.available {
+    background: #44445e;
+    cursor: pointer;
+}
+
+.seat.available:hover {
+    background: #7777a0;
+}
+
+.seat.selected {
+    background: #22c55e;
+    cursor: pointer;
+}
+
+.seat.occupied {
+    background: #e05252;
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+/* Booking Summary */
+.summary {
+    background: #30304b;
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 30px;
+    text-align: left;
+}
+
+.summary h2 {
+    color: #a78bfa;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.summary p {
+    margin: 12px 0;
+    color: #ddd;
+}
+
+.summary h3 {
+    color: #22c55e;
+    margin-top: 20px;
+    text-align: center;
+}
+
+button {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    margin-top: 20px;
+    background: #8b5cf6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #7c3aed;
+}
+
+@media (max-width: 500px) {
+    .container {
+        padding: 18px 10px;
+    }
+
+    .seat-row {
+        gap: 5px;
+    }
+
+    .seat {
+        width: 22px;
+        height: 23px;
+    }
+
+    .row-label {
+        width: 15px;
+    }
+}
